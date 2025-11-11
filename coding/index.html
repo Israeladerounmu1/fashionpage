@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Isabella Couture - Crafting Timeless Fashion for Modern Women">
+    <meta property="og:title" content="Isabella Couture - Fashion Designer Portfolio">
+    <meta property="og:description" content="Custom designs, made with elegance and precision.">
+    <meta property="og:image" content="./HOME.png">
+    <link rel="shortcut icon" href="./HOME.png" type="image/x-icon">
+    <title>Isabella Couture - Fashion Designer Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Animate.css for animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="70">
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scrollProgress" class="scroll-progress"></div>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">
+                <img src="./HOME.png" alt="Isabella Couture Logo" class="logo">
+                Isabella Couture
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#collections">Collections</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#booking">Book Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <button id="themeToggle" class="btn btn-link nav-link text-white"><i class="fas fa-moon"></i></button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="floating-shapes">
+            <div class="shape shape1"></div>
+            <div class="shape shape2"></div>
+            <div class="shape shape3"></div>
+        </div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-12 text-center text-white">
+                    <h1 class="hero-title animate__animated animate__fadeInUp">Crafting Confidence Through Style.</h1>
+                    <p class="hero-subtitle animate__animated animate__fadeInUp animate__delay-1s">Custom designs, made with elegance and precision.</p>
+                    <div class="hero-buttons mt-4">
+                        <a href="#collections" class="btn btn-primary btn-lg me-3">View Collections</a>
+                        <a href="#booking" class="btn btn-outline-light btn-lg">Book Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="./HOME.png" alt="Isabella - The Designer" class="img-fluid rounded-3 shadow-lg animate__animated animate__fadeInLeft">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title animate__animated animate__fadeInRight">10+ Years of Designing Dreams.</h2>
+                    <p class="about-text animate__animated animate__fadeInRight animate__delay-1s">With over a decade of experience in haute couture, Isabella specializes in creating bespoke garments that blend traditional craftsmanship with contemporary elegance. Her designs are inspired by the timeless beauty of nature and the strength of modern women, resulting in pieces that are both wearable and unforgettable.</p>
+                    <a href="#testimonials" class="btn btn-primary mt-3 animate__animated animate__fadeInUp animate__delay-2s">View Testimonials</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate__animated animate__fadeInUp">Collections</h2>
+            <div class="filter-buttons text-center mb-4">
+                <button class="btn btn-outline-primary filter-btn active" data-filter="all">All</button>
+                <button class="btn btn-outline-primary filter-btn" data-filter="evening">Evening</button>
+                <button class="btn btn-outline-primary filter-btn" data-filter="bridal">Bridal</button>
+                <button class="btn btn-outline-primary filter-btn" data-filter="casual">Casual</button>
+            </div>
+            <div class="row g-4" id="collectionGrid">
+                <div class="col-md-4 collection-item evening">
+                    <div class="collection-card animate__animated animate__fadeInUp">
+                        <img src="./HOME.png" alt="Evening Collection" class="img-fluid rounded-3">
+                        <div class="collection-overlay">
+                            <h5>Evening Elegance</h5>
+                            <p>Sophisticated gowns for special occasions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 collection-item bridal">
+                    <div class="collection-card animate__animated animate__fadeInUp animate__delay-1s">
+                        <img src="./HOME.png" alt="Bridal Collection" class="img-fluid rounded-3">
+                        <div class="collection-overlay">
+                            <h5>Bridal Dreams</h5>
+                            <p>Custom wedding dresses tailored to perfection</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 collection-item casual">
+                    <div class="collection-card animate__animated animate__fadeInUp animate__delay-2s">
+                        <img src="./HOME.png" alt="Casual Collection" class="img-fluid rounded-3">
+                        <div class="collection-overlay">
+                            <h5>Casual Chic</h5>
+                            <p>Everyday wear with a touch of luxury</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate__animated animate__fadeInUp">Our Services</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="service-card text-center animate__animated animate__fadeInUp">
+                        <i class="fas fa-palette fa-3x mb-3" style="color: #eab8b3;"></i>
+                        <h5>Custom Design</h5>
+                        <p>Personalized fashion design tailored to your unique style and vision.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center animate__animated animate__fadeInUp animate__delay-1s">
+                        <i class="fas fa-cut fa-3x mb-3" style="color: #eab8b3;"></i>
+                        <h5>Tailoring</h5>
+                        <p>Expert tailoring services ensuring perfect fit and craftsmanship.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center animate__animated animate__fadeInUp animate__delay-2s">
+                        <i class="fas fa-magic fa-3x mb-3" style="color: #eab8b3;"></i>
+                        <h5>Alterations</h5>
+                        <p>Professional alterations to make any garment fit perfectly.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center animate__animated animate__fadeInUp">
+                        <i class="fas fa-camera fa-3x mb-3" style="color: #eab8b3;"></i>
+                        <h5>Photography</h5>
+                        <p>Professional fashion photography to showcase your designs.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center animate__animated animate__fadeInUp animate__delay-1s">
+                        <i class="fas fa-graduation-cap fa-3x mb-3" style="color: #eab8b3;"></i>
+                        <h5>Workshops</h5>
+                        <p>Learn fashion design and sewing techniques in our workshops.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card text-center animate__animated animate__fadeInUp animate__delay-2s">
+                        <i class="fas fa-handshake fa-3x mb-3" style="color: #eab8b3;"></i>
+                        <h5>Consultation</h5>
+                        <p>Expert advice on fashion trends and personal styling.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Client Testimonials</h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="testimonial-card">
+                            <img src="./HOME.png" alt="Client 1" class="testimonial-img">
+                            <blockquote class="testimonial-quote">"Isabella's attention to detail is unparalleled. My wedding dress was everything I dreamed of and more."</blockquote>
+                            <cite class="testimonial-author">Sarah Johnson - Bridal Client</cite>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial-card">
+                            <img src="./HOME.png" alt="Client 2" class="testimonial-img">
+                            <blockquote class="testimonial-quote">"The evening gown Isabella created for me turned heads at the gala. Truly exquisite craftsmanship."</blockquote>
+                            <cite class="testimonial-author">Emma Davis - Evening Wear Client</cite>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial-card">
+                            <img src="./HOME.png" alt="Client 3" class="testimonial-img">
+                            <blockquote class="testimonial-quote">"From concept to creation, Isabella made the process seamless and enjoyable. Highly recommend!"</blockquote>
+                            <cite class="testimonial-author">Lisa Chen - Custom Design Client</cite>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="booking-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="section-title text-center mb-4">Book a Design Consultation</h2>
+                    <p class="text-center mb-5">Let's create something beautiful together.</p>
+                    <form id="bookingForm" class="booking-form">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="tel" class="form-control" placeholder="Phone Number" pattern="[0-9]{10}" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="4" placeholder="Tell us about your design vision..." required></textarea>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">Submit Consultation Request</button>
+                            </div>
+                        </div>
+                        <div id="formMsg" class="mt-3 text-center"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Isabella Couture</h5>
+                    <p>Crafting timeless fashion with elegance and precision for modern women.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#hero" class="text-white">Home</a></li>
+                        <li><a href="#about" class="text-white">About</a></li>
+                        <li><a href="#collections" class="text-white">Collections</a></li>
+                        <li><a href="#services" class="text-white">Services</a></li>
+                        <li><a href="#booking" class="text-white">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#" class="text-white me-3" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3" title="Pinterest"><i class="fab fa-pinterest"></i></a>
+                        <a href="#" class="text-white me-3" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-white me-3" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white me-3" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="text-white" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Gallery -->
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="galleryModalLabel">Collection Image</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="modalImage" src="" alt="Collection Image" class="img-fluid">
+                    <p id="modalCaption" class="mt-3"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome for icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
